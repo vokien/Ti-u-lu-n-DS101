@@ -1,0 +1,38 @@
+{
+  "Stage3_Temp_7City": {
+    "id": "Stage3_Temp_7City",
+    "file": "stage3_temp_7city_deseasonalized.npy",
+    "T": 540,
+    "d": 7,
+    "num_h": 40,
+    "n_iter": 6000,
+    "k_forward": 7,
+    "k_backward": 7,
+    "s_hat": 3.4051,
+    "c_alpha": 3.6793,
+    "p_value": 0.203,
+    "reject_h0": false,
+    "conclusion": "Chap nhan H0 (Thoa man Markov bac 1)",
+    "cv_sec": 424.4,
+    "test_sec": 315.73,
+    "total_sec": 740.17
+  },
+  "Stage3_VAR3_PaperSeed0": {
+    "id": "Stage3_VAR3_PaperSeed0",
+    "file": "stage3_var3_paper_seed0.npy",
+    "T": 500,
+    "d": 3,
+    "num_h": 20,
+    "n_iter": 6000,
+    "k_forward": 3,
+    "k_backward": 3,
+    "s_hat": 3.3048,
+    "c_alpha": 3.1613,
+    "p_value": 0.024,
+    "reject_h0": true,
+    "conclusion": "Bac bo H0 (Vi pham Markov bac 1)",
+    "cv_sec": 158.31,
+    "test_sec": 116.64,
+    "total_sec": 275.0
+  }
+}

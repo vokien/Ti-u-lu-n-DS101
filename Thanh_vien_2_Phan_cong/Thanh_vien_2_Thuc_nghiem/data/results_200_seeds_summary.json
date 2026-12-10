@@ -1,0 +1,58 @@
+{
+  "Stage2_VAR1_Markov": {
+    "n_seeds": 200,
+    "n_reject_h0": 9,
+    "reject_rate": 0.045,
+    "mean_p": 0.49789500000000003,
+    "std_p": 0.2667386389003514,
+    "median_p": 0.4995,
+    "q25_p": 0.2785,
+    "q75_p": 0.7244999999999999,
+    "min_p": 0.008,
+    "max_p": 0.996,
+    "mean_s_hat": 2.2527150000000002,
+    "mean_c_alpha": 2.7036360000000004,
+    "k_forward_counts": {
+      "1": 5,
+      "3": 53,
+      "5": 68,
+      "7": 74
+    },
+    "k_backward_counts": {
+      "1": 7,
+      "3": 49,
+      "5": 71,
+      "7": 73
+    },
+    "mean_cv_sec": 125.5402,
+    "mean_test_sec": 104.90075
+  },
+  "Stage2_VAR2_NonMarkov": {
+    "n_seeds": 200,
+    "n_reject_h0": 200,
+    "reject_rate": 1.0,
+    "mean_p": 0.0,
+    "std_p": 0.0,
+    "median_p": 0.0,
+    "q25_p": 0.0,
+    "q75_p": 0.0,
+    "min_p": 0.0,
+    "max_p": 0.0,
+    "mean_s_hat": 6.405082,
+    "mean_c_alpha": 2.9044555,
+    "k_forward_counts": {
+      "1": 11,
+      "3": 51,
+      "5": 64,
+      "7": 74
+    },
+    "k_backward_counts": {
+      "1": 14,
+      "3": 55,
+      "5": 60,
+      "7": 71
+    },
+    "mean_cv_sec": 127.28580000000002,
+    "mean_test_sec": 105.15975
+  }
+}
