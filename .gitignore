@@ -59,3 +59,4 @@ figures/*.png
 
 # PDF papers (large)
 *.pdf
+!Thanh_vien_2_Phan_cong/Bai_bao_Zhou_2023_Markov_Test.pdf

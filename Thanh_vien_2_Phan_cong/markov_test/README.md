@@ -1,21 +1,20 @@
-# Testing for the Markov Property in Time Series via Deep Conditional Generative Learning
+# Kiểm định tính chất Markov trong chuỗi thời gian qua Học sinh có điều kiện sâu
 
-This repository contains the implementation for the JRSSB paper "Testing for the Markov Property in Time Series via Deep Conditional Generative Learning
-" in Python. 
+Repository này chứa triển khai cho bài báo JRSSB *"Testing for the Markov Property in Time Series via Deep Conditional Generative Learning"* bằng Python.
 
-## Summary of the paper
+## Tóm tắt bài báo
 
-The Markov property is widely imposed in time series analysis. Correspondingly, testing the Markov property, and relatedly, inferring the order of a Markov model, is of paramount importance. In this article, we propose a nonparametric testing procedure for the Markov property in high-dimensional time series via deep conditional generative learning. We also apply the test sequentially to determine the order of the Markov model. We show the test controls the type-I error asymptotically, and has the power approaching one. Our proposal makes novel contributions in several ways. We utilize and extend state-of-the-art deep generative learning to estimate the conditional density functions, and establish a sharp upper bound on the approximation error of the estimators. We derive a doubly robust test statistic, which employs nonparametric estimation but achieves a parametric convergence rate. We further adopt sample splitting and cross-fitting to minimize the conditions required to ensure the consistency of the test. We demonstrate the efficacy of the test through both simulations and three data applications. 
+Tính chất Markov được áp dụng rộng rãi trong phân tích chuỗi thời gian. Do đó, kiểm định tính chất Markov, và liên quan đến đó là suy ra bậc của mô hình Markov, là việc cực kỳ quan trọng. Trong bài báo này, chúng tôi đề xuất một thủ tục kiểm định phi tham số cho tính chất Markov trong chuỗi thời gian đa chiều thông qua học sinh có điều kiện sâu. Chúng tôi cũng áp dụng kiểm định theo thứ tự để xác định bậc của mô hình Markov. Chúng tôi cho thấy kiểm định kiểm soát sai lầm loại I tiệm cận, và có lực kiểm định tiến gần 1. Đề xuất của chúng tôi đóng góp mới mẻ ở một số khía cạnh. Chúng tôi sử dụng và mở rộng học sinh trạng thái hiện tại để ước lượng các hàm mật độ có điều kiện, và thiết lập một cận trên sắc bén cho sai số xấp xỉ của các bộ ước lượng. Chúng tôi xây dựng một thống kê kiểm định song trùng bền vững, sử dụng ước lượng phi tham số nhưng đạt tốc độ hội tụ tham số. Chúng tôi cũng áp dụng chia mẫu và cross-fitting để tối thiểu hóa các điều kiện cần thiết để đảm bảo tính nhất quán của kiểm định. Chúng tôi chứng minh hiệu quả của kiểm định thông qua cả mô phỏng và ba ứng dụng dữ liệu thực tế.
 
+## Hình ảnh minh họa
 
+**Hình mô phỏng:**
+<img align="center" src="fig_sim.png" alt="mô phỏng" width="600">
 
-**Figures**:  
- <img align="center" src="fig_sim.png" alt="drawing" width="600">
- 
- <img align="center" src="fig_real.png" alt="drawing" width="600">
+**Hình dữ liệu thực:**
+<img align="center" src="fig_real.png" alt="dữ liệu thực" width="600">
 
-
-## Requirement
+## Yêu cầu môi trường
 
 + Python 3.6
     + numpy 1.18.5
@@ -24,19 +23,18 @@ The Markov property is widely imposed in time series analysis. Correspondingly, 
     + tensorflow 2.1.3
     + sklearn 0.23.2
 
+## Tổng quan file
 
-
-## File Overview
-- `markov_test/`: This module contains all python functions used in numerical experiments and real data analysis.
-  - `MDN_VAR_CV.py` contains the utility functions to implement MDN based test for VAR model.
-  - `MDN_SHRED_CV.py` contains the utility functions to implement MDN based test for Threshold model.
-  - `MDN_MARCH_CV.py` contains the utility functions to implement MDN based test for MARCH model.
-  - `REAL.py` contains the utility functions for the application of real dataset.
-  - `_utility.py` and `_utility_RL.py` contains the basic functions used in simulations and real data analysis.
-- `data/`: This folder where the output results and the dataset should be put.
-  - `7cityMonth.dat` is the Temperature data. 
-  - The PM2.5 data is publicly available at [here](https://archive.ics.uci.edu/ml/datasets/Beijing+PM2.5+Data). 
-  - The OhioT1DM dataset is publicly available at [here](http://smarthealth.cs.ohio.edu/OhioT1DM-dataset.html).
-- `result/`: This folder where the output results should be put.
-  - `result.ipynb` is the jupyter notebook to output the results. 
-- `command.ls` contains all the python commands to replicate the results in the paper. It will run all the `xxx_run_cv.py` files in the main folder. You can also customize the config of hyperparameters by yourself.
+- `markov_test/`: Module này chứa tất cả các hàm Python dùng trong thực nghiệm số và phân tích dữ liệu thực.
+  - `MDN_VAR_CV.py` chứa các hàm tiện ích để triển khai kiểm định MDN cho mô hình VAR.
+  - `MDN_SHRED_CV.py` chứa các hàm tiện ích để triển khai kiểm định MDN cho mô hình Threshold.
+  - `MDN_MARCH_CV.py` chứa các hàm tiện ích để triển khai kiểm định MDN cho mô hình MARCH.
+  - `REAL.py` chứa các hàm tiện ích cho ứng dụng dữ liệu thực.
+  - `_utility.py` và `_utility_RL.py` chứa các hàm cơ bản dùng trong mô phỏng và phân tích dữ liệu thực.
+- `data/`: Thư mục chứa kết quả đầu ra và tập dữ liệu.
+  - `7cityMonth.dat` là dữ liệu Temperature.
+  - Dữ liệu PM2.5 có sẵn công khai tại [đây](https://archive.ics.uci.edu/ml/datasets/Beijing+PM2.5+Data).
+  - Dữ liệu OhioT1DM có sẵn công khai tại [đây](http://smarthealth.cs.ohio.edu/OhioT1DM-dataset.html).
+- `result/`: Thư mục chứa kết quả đầu ra.
+  - `result.ipynb` là notebook Jupyter để xuất kết quả.
+- `command.ls` chứa tất cả các lệnh Python để tái lập kết quả trong bài báo. Nó sẽ chạy tất cả các file `xxx_run_cv.py` trong thư mục chính. Bạn cũng có thể tùy chỉnh cấu hình siêu tham số theo ý muốn.

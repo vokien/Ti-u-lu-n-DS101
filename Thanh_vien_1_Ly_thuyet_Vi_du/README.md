@@ -16,8 +16,7 @@ Theo phân công nhóm (xem `Thanh_vien_2_Phan_cong/THỐNG KÊ XÁC SUẤT CHUY
 1. **Video bài giảng:** https://www.youtube.com/watch?v=c2-QsPyT-FQ
 2. **Paper gốc:** Zhou, Y., Shi, C., Li, L., & Yao, Q. (2023). *Testing for the Markov Property in Time Series via Deep Conditional Generative Learning*. JRSSB, 85(4), 1204-1222.
 3. **Tài liệu hướng dẫn song ngữ (trong folder Thanh_vien_2_Phan_cong):**
-   - `Noi_dung_trong_tam_Zhou_2023_Song_Ngu.md` - Chi tiết lý thuyết paper
-   - `Huong_dan_Zhou_2023_va_Scope_Thanh_vien_2.md` - Phân tích scope và đối chiếu paper vs code
+   - `Zhou_2023_Phạm_vi_Thành_viên_2_Hợp_nhất.md` - Chi tiết lý thuyết paper + phân tích scope
 
 ## Đầu vào từ Thành viên 2 (đã có sẵn trong `Thanh_vien_2_Phan_cong/`)
 
@@ -30,7 +29,7 @@ Theo phân công nhóm (xem `Thanh_vien_2_Phan_cong/THỐNG KÊ XÁC SUẤT CHUY
 ## Điểm bàn giao cần lưu ý
 
 - Giai đoạn 2: Sử dụng ví dụ VAR(1) vs VAR(2) đã có sẵn trong báo cáo của Thành viên 2
-- Giai đoạn 3: Tham khảo `Noi_dung_trong_tam_Zhou_2023_Song_Ngu.md` để viết phần diễn giải Generative Model
+- Giai đoạn 3: Tham khảo `Zhou_2023_Phạm_vi_Thành_viên_2_Hợp_nhất.md` để viết phần diễn giải Generative Model
 - Giai đoạn 4: Biên tập toàn bộ tiểu luận, đảm bảo mạch lạc Video → Paper → Thực nghiệm
 
 ## Cấu trúc thư mục đề xuất cho Thành viên 1
