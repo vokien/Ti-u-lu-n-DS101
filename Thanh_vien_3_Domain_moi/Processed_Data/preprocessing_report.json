@@ -1,0 +1,305 @@
+{
+  "schema_target": "Thanh_vien_2_Phan_cong/Thanh_vien_2_Thuc_nghiem/kaggle/markov_test_kaggle.py",
+  "required_contract": {
+    "type": "numpy.ndarray (2D)",
+    "shape": [
+      600,
+      4
+    ],
+    "dtype": "float64",
+    "chunks_divisible_by_3": true,
+    "zero_nan_inf": true,
+    "stationary_adf_5pct": true,
+    "zscore_standardized": true
+  },
+  "datasets": {
+    "cloud_markov1": {
+      "name": "cloud_markov1",
+      "source_csv": "Data_Sourcing/raw_data/cloud_markov1_raw.csv",
+      "output_npy": "Processed_Data/cloud_markov1.npy",
+      "shape": [
+        600,
+        4
+      ],
+      "dtype": "float64",
+      "file_size_kb": 18.88,
+      "raw_nan_count": 0,
+      "processed_nan_count": 0,
+      "processed_inf_count": 0,
+      "scaler_mean_raw": [
+        -0.0209,
+        -0.0063,
+        0.0441,
+        0.0252
+      ],
+      "scaler_std_raw": [
+        0.6643,
+        0.6925,
+        0.614,
+        0.6136
+      ],
+      "processed_mean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "processed_std": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "adf_stationarity": {
+        "cpu_util_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -11.9385,
+          "p_value_bound": "< 0.001",
+          "used_lag": 0,
+          "n_obs": 599,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "mem_heap_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -10.9445,
+          "p_value_bound": "< 0.001",
+          "used_lag": 0,
+          "n_obs": 599,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "disk_io_wait": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -13.0191,
+          "p_value_bound": "< 0.001",
+          "used_lag": 0,
+          "n_obs": 599,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "net_shuffle_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -10.2623,
+          "p_value_bound": "< 0.001",
+          "used_lag": 1,
+          "n_obs": 598,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        }
+      },
+      "chunk_stability_L3": [
+        {
+          "chunk": 1,
+          "range": [
+            0,
+            200
+          ],
+          "mean": [
+            -0.1989,
+            -0.1071,
+            -0.1493,
+            -0.1438
+          ],
+          "std": [
+            0.9836,
+            0.9799,
+            0.9839,
+            1.0893
+          ]
+        },
+        {
+          "chunk": 2,
+          "range": [
+            200,
+            400
+          ],
+          "mean": [
+            -0.0638,
+            -0.144,
+            -0.1231,
+            -0.0686
+          ],
+          "std": [
+            1.0285,
+            1.0479,
+            1.034,
+            1.0211
+          ]
+        },
+        {
+          "chunk": 3,
+          "range": [
+            400,
+            600
+          ],
+          "mean": [
+            0.2627,
+            0.251,
+            0.2724,
+            0.2125
+          ],
+          "std": [
+            0.9285,
+            0.92,
+            0.9226,
+            0.8367
+          ]
+        }
+      ],
+      "tv2_pipeline_compatible": true
+    },
+    "cloud_non_markov": {
+      "name": "cloud_non_markov",
+      "source_csv": "Data_Sourcing/raw_data/cloud_non_markov_raw.csv",
+      "output_npy": "Processed_Data/cloud_non_markov.npy",
+      "shape": [
+        600,
+        4
+      ],
+      "dtype": "float64",
+      "file_size_kb": 18.88,
+      "raw_nan_count": 0,
+      "processed_nan_count": 0,
+      "processed_inf_count": 0,
+      "scaler_mean_raw": [
+        0.0347,
+        0.0042,
+        0.0852,
+        -0.0085
+      ],
+      "scaler_std_raw": [
+        0.6595,
+        0.6103,
+        0.7033,
+        0.6016
+      ],
+      "processed_mean": [
+        -0.0,
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "processed_std": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "adf_stationarity": {
+        "cpu_util_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -23.7439,
+          "p_value_bound": "< 0.001",
+          "used_lag": 1,
+          "n_obs": 598,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "mem_heap_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -25.435,
+          "p_value_bound": "< 0.001",
+          "used_lag": 1,
+          "n_obs": 598,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "disk_io_wait": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -15.7346,
+          "p_value_bound": "< 0.001",
+          "used_lag": 2,
+          "n_obs": 597,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        },
+        "net_shuffle_dev": {
+          "method": "exact_ols_adf_mackinnon",
+          "adf_stat": -27.2398,
+          "p_value_bound": "< 0.001",
+          "used_lag": 1,
+          "n_obs": 598,
+          "crit_1pct": -3.4413,
+          "crit_5pct": -2.8664,
+          "crit_10pct": -2.5693,
+          "is_stationary_5pct": true
+        }
+      },
+      "chunk_stability_L3": [
+        {
+          "chunk": 1,
+          "range": [
+            0,
+            200
+          ],
+          "mean": [
+            -0.0525,
+            -0.064,
+            -0.0243,
+            -0.0514
+          ],
+          "std": [
+            0.8896,
+            0.959,
+            0.9438,
+            0.9214
+          ]
+        },
+        {
+          "chunk": 2,
+          "range": [
+            200,
+            400
+          ],
+          "mean": [
+            0.0074,
+            0.0069,
+            0.0454,
+            0.0475
+          ],
+          "std": [
+            1.057,
+            1.0326,
+            1.0226,
+            1.0015
+          ]
+        },
+        {
+          "chunk": 3,
+          "range": [
+            400,
+            600
+          ],
+          "mean": [
+            0.0451,
+            0.0572,
+            -0.0211,
+            0.0039
+          ],
+          "std": [
+            1.0424,
+            1.0033,
+            1.0298,
+            1.0691
+          ]
+        }
+      ],
+      "tv2_pipeline_compatible": true
+    }
+  }
+}

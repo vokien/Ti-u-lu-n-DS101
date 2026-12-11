@@ -1,0 +1,166 @@
+{
+  "domain": "Cloud / Big Data Telemetry (Apache Spark / Kubernetes Cluster)",
+  "sampling_interval": "5 minutes",
+  "columns": [
+    "cpu_util_dev",
+    "mem_heap_dev",
+    "disk_io_wait",
+    "net_shuffle_dev"
+  ],
+  "datasets": {
+    "cloud_markov1": {
+      "meta": {
+        "scenario": "cloud_markov1",
+        "ground_truth_markov_order": 1,
+        "expected_h0_decision": "Accept H0 (p > 0.05)",
+        "n_obs": 600,
+        "x_dims": 4,
+        "burn_in": 500,
+        "seed": 101,
+        "spectral_radius_linear": 0.74867,
+        "nonlinear_threshold_enabled": false
+      },
+      "diagnostics": {
+        "shape": [
+          600,
+          4
+        ],
+        "dtype": "float64",
+        "nan_count": 0,
+        "inf_count": 0,
+        "mean": [
+          -0.0209,
+          -0.0063,
+          0.0441,
+          0.0252
+        ],
+        "std": [
+          0.6643,
+          0.6925,
+          0.614,
+          0.6136
+        ],
+        "min": [
+          -1.875,
+          -1.8679,
+          -1.6928,
+          -1.83
+        ],
+        "max": [
+          1.92,
+          1.7648,
+          2.5288,
+          2.1864
+        ],
+        "lag1_ols_mse": 0.2484,
+        "resid_vs_own_lag2": [
+          {
+            "column": "cpu_util_dev",
+            "r_resid_vs_lag2": -0.0242,
+            "p_value": 0.5554087650033595
+          },
+          {
+            "column": "mem_heap_dev",
+            "r_resid_vs_lag2": 0.0215,
+            "p_value": 0.5991951784117621
+          },
+          {
+            "column": "disk_io_wait",
+            "r_resid_vs_lag2": -0.0376,
+            "p_value": 0.35932530908578275
+          },
+          {
+            "column": "net_shuffle_dev",
+            "r_resid_vs_lag2": 0.057,
+            "p_value": 0.16387767026140446
+          }
+        ],
+        "disk_resid_vs_mem_lag2_spill": {
+          "r": 0.0139,
+          "p_value": 0.7347265248214844
+        }
+      }
+    },
+    "cloud_non_markov": {
+      "meta": {
+        "scenario": "cloud_non_markov",
+        "ground_truth_markov_order": 2,
+        "expected_h0_decision": "Reject H0 (p <= 0.05)",
+        "n_obs": 600,
+        "x_dims": 4,
+        "burn_in": 500,
+        "seed": 102,
+        "spectral_radius_linear": 0.74309,
+        "nonlinear_threshold_enabled": true,
+        "gc_threshold_tau": 0.45,
+        "gc_trigger_rate": 0.2267,
+        "gc_weights": [
+          0.55,
+          -0.25,
+          0.95,
+          -0.4
+        ]
+      },
+      "diagnostics": {
+        "shape": [
+          600,
+          4
+        ],
+        "dtype": "float64",
+        "nan_count": 0,
+        "inf_count": 0,
+        "mean": [
+          0.0347,
+          0.0042,
+          0.0852,
+          -0.0085
+        ],
+        "std": [
+          0.6595,
+          0.6103,
+          0.7033,
+          0.6016
+        ],
+        "min": [
+          -2.1074,
+          -1.8904,
+          -2.1702,
+          -1.9381
+        ],
+        "max": [
+          2.1174,
+          2.0548,
+          2.5402,
+          2.0338
+        ],
+        "lag1_ols_mse": 0.3702,
+        "resid_vs_own_lag2": [
+          {
+            "column": "cpu_util_dev",
+            "r_resid_vs_lag2": -0.4086,
+            "p_value": 1.8355955695767484e-25
+          },
+          {
+            "column": "mem_heap_dev",
+            "r_resid_vs_lag2": -0.4598,
+            "p_value": 1.2836831230718962e-32
+          },
+          {
+            "column": "disk_io_wait",
+            "r_resid_vs_lag2": -0.4257,
+            "p_value": 1.0156154583111993e-27
+          },
+          {
+            "column": "net_shuffle_dev",
+            "r_resid_vs_lag2": -0.4803,
+            "p_value": 7.650310295577261e-36
+          }
+        ],
+        "disk_resid_vs_mem_lag2_spill": {
+          "r": 0.4151,
+          "p_value": 2.651239977740867e-26
+        }
+      }
+    }
+  }
+}

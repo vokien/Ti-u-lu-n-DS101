@@ -1,0 +1,65 @@
+{
+  "mode": "core-check",
+  "pipeline_core": "Thanh_vien_2_Phan_cong/Thanh_vien_2_Thuc_nghiem/kaggle/markov_test_kaggle.py",
+  "hyperparams": {
+    "test_lag": 1,
+    "chunks": 3,
+    "n_proj": 1000,
+    "n_gen": 100,
+    "max_lag_q": 10,
+    "bootstrap_reps": 1000,
+    "alpha": 0.05
+  },
+  "results": [
+    {
+      "id": "Cloud_Markov1_Stateless",
+      "file": "cloud_markov1.npy",
+      "description": "Cloud Telemetry Stateless (Chuẩn Markov bậc 1 — H0 Đúng)",
+      "T": 600,
+      "d": 4,
+      "expected_reject": false,
+      "tv2_dr_core_linear_gaussian": {
+        "generator": "linear_gaussian",
+        "p_value": 0.449,
+        "s_hat": 2.5538,
+        "c_alpha": 2.9234,
+        "reject_h0": false,
+        "elapsed_sec": 26.28
+      },
+      "tv2_dr_core_mlp_nonlinear": {
+        "generator": "mlp_residual",
+        "p_value": 0.7,
+        "s_hat": 2.4409,
+        "c_alpha": 2.9534,
+        "reject_h0": false,
+        "elapsed_sec": 22.05
+      },
+      "both_match_ground_truth": true
+    },
+    {
+      "id": "Cloud_NonMarkov_GCSpill",
+      "file": "cloud_non_markov.npy",
+      "description": "Cloud Telemetry Batch + GC/Disk Spill t-2 (Vi phạm Markov bậc 1 — H0 Sai)",
+      "T": 600,
+      "d": 4,
+      "expected_reject": true,
+      "tv2_dr_core_linear_gaussian": {
+        "generator": "linear_gaussian",
+        "p_value": 0.0,
+        "s_hat": 5.9145,
+        "c_alpha": 3.0472,
+        "reject_h0": true,
+        "elapsed_sec": 22.44
+      },
+      "tv2_dr_core_mlp_nonlinear": {
+        "generator": "mlp_residual",
+        "p_value": 0.0,
+        "s_hat": 5.8377,
+        "c_alpha": 3.0508,
+        "reject_h0": true,
+        "elapsed_sec": 21.16
+      },
+      "both_match_ground_truth": true
+    }
+  ]
+}

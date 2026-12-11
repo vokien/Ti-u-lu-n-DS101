@@ -1,0 +1,31 @@
+{
+  "mode": "full",
+  "results": [
+    {
+      "id": "Cloud_Markov1_Stateless",
+      "T": 600,
+      "d": 4,
+      "k_forward": 3,
+      "k_backward": 5,
+      "s_hat": 2.6716,
+      "c_alpha": 3.3538,
+      "p_value": 0.859,
+      "reject_h0": false,
+      "expected": "Chấp nhận H0 (p > 0.05)",
+      "total_sec": 510.27
+    },
+    {
+      "id": "Cloud_NonMarkov_GCSpill",
+      "T": 600,
+      "d": 4,
+      "k_forward": 7,
+      "k_backward": 7,
+      "s_hat": 5.9009,
+      "c_alpha": 3.3574,
+      "p_value": 0.0,
+      "reject_h0": true,
+      "expected": "Bác bỏ H0 (p <= 0.05)",
+      "total_sec": 517.52
+    }
+  ]
+}
